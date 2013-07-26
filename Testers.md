@@ -1,16 +1,19 @@
-**OSX**  
-Termial.app:
+### OSX
 
-iTerm:
+#### Termial.app:
 
-**Windows**  
-PowerShell:
+#### iTerm:
+
+### Windows
+
+#### PowerShell:
 - [@danielchatfield](https://github.com/danielchatfield)
 
-CMD:
+#### CMD:
 - [@danielchatfield](https://github.com/danielchatfield)
 
-Cygwin:
+#### Cygwin:
 
-**Ubuntu**  
-Terminal:
+### Ubuntu
+
+#### Terminal:
