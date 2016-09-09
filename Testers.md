@@ -17,3 +17,8 @@
 ### Ubuntu
 
 #### Terminal:
+
+### Arch Linux
+
+#### Termite:
+- [@mrkmg](https://github.com/mrkmg) *zsh*
