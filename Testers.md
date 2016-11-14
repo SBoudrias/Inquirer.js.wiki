@@ -19,6 +19,6 @@
 #### Terminal:
 
 ### Arch Linux
-- [@shesmu](https://github.com/shesmu) xterm-termite
+- [@shesmu](https://github.com/shesmu) xterm
 #### Termite:
 - [@mrkmg](https://github.com/mrkmg) *zsh*
