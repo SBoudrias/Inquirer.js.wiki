@@ -1,6 +1,6 @@
 ### OSX
 
-#### Termial.app:
+#### Terminal.app:
 
 #### iTerm:
 
