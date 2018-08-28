@@ -1,8 +1,10 @@
 ### OSX
 
 #### Terminal.app:
+- [@alexlee-dev](https://github.com/alexlee-dev)
 
 #### iTerm:
+- [@alexlee-dev](https://github.com/alexlee-dev)
 
 ### Windows
 
