@@ -22,5 +22,6 @@
 
 ### Arch Linux
 - [@shesmu](https://github.com/shesmu) xterm
+- [@vasanthdeveloper](https://github.com/vasanthdeveloper) Konsole
 #### Termite:
 - [@mrkmg](https://github.com/mrkmg) *zsh*
