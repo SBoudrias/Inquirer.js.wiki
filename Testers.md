@@ -1,27 +1,27 @@
 ### OSX
-
-#### Terminal.app:
+**Terminal.app:**
 - [@alexlee-dev](https://github.com/alexlee-dev)
 
-#### iTerm:
+**iTerm:**
 - [@alexlee-dev](https://github.com/alexlee-dev)
 
 ### Windows
-
-#### PowerShell:
+**PowerShell:**
 - [@danielchatfield](https://github.com/danielchatfield)
 
-#### CMD:
+**CMD:**
 - [@danielchatfield](https://github.com/danielchatfield)
 
-#### Cygwin:
-
+**Cygwin:**
 ### Ubuntu
-
-#### Terminal:
+**Terminal:**
 
 ### Arch Linux
-- [@shesmu](https://github.com/shesmu) xterm
-- [@vasanthdeveloper](https://github.com/vasanthdeveloper) Konsole
-#### Termite:
+**XTerm:**
+- [@shesmu](https://github.com/shesmu)
+
+**Konsole:**
+- [@vasanthdeveloper](https://github.com/vasanthdeveloper)
+
+**Termite:**
 - [@mrkmg](https://github.com/mrkmg) *zsh*
