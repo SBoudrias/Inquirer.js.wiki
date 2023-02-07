@@ -15,6 +15,7 @@
 **Cygwin:**
 ### Ubuntu
 **Terminal:**
+- [Jack Linhart](https://github.com/iatenine) *Bash*
 
 ### Arch Linux
 **XTerm:**
